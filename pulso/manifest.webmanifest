@@ -1,0 +1,20 @@
+{
+  "name": "Pulso — Gestor de gastos con carácter",
+  "short_name": "Pulso",
+  "description": "El gestor de gastos que entiende por qué gastas, no solo en qué. Etiqueta tus gastos por estado de ánimo, simula tu futuro financiero y ve crecer tu jardín de metas.",
+  "id": "/pulso/",
+  "start_url": "/pulso/?source=pwa",
+  "scope": "/pulso/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b3d2e",
+  "theme_color": "#0b3d2e",
+  "lang": "es",
+  "dir": "ltr",
+  "categories": ["finance", "productivity", "lifestyle"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
